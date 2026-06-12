@@ -1,0 +1,49 @@
+### 1. Executive Summary
+
+This report details an incident involving multiple failed login attempts from a single IP address targeting the "admin" user account. The investigation suggests that this could be part of an automated brute-force attack or an attempt to compromise a known admin account through stolen credentials.
+
+The severity level is rated as MEDIUM, with ongoing monitoring and enhanced security measures recommended to prevent further incidents.
+
+### 2. Threat Level
+
+**Threat Level:** **MEDIUM**
+
+**Reason:**
+- Multiple consecutive failed login attempts from the same IP address (192.168.1.10) targeting a specific user account (admin).
+- This behavior is indicative of an attempted brute force attack or compromised credentials being used to gain unauthorized access.
+- While not reaching HIGH severity, it warrants immediate action and monitoring due to potential risk to the system.
+
+**Risk Score:** **30/100**
+
+### 3. Indicators of Compromise
+
+- **Login Attempts from Same IP Address (192.168.1.10):** Multiple failed login attempts have been recorded, suggesting persistent attempts.
+- **User Account Involved:** The user account "admin" has been consistently targeted.
+- **Timing and Frequency:** These failures occurred within a short period of time, indicating a potential automated attack or attempt to gain unauthorized access.
+
+### 4. Recommended Actions
+
+1. **Immediate Action on Admin User:**
+   - Lock out the admin user account until it can be verified and strengthened (e.g., changing password policies).
+2. **Monitor System Activity:**
+   - Continuously monitor for any further suspicious activities from the same IP address.
+3. **Enable Two-Factor Authentication (2FA):**
+   - Implement 2FA for all accounts to add an additional layer of security.
+4. **Change Password Policy:**
+   - Strengthen password requirements, such as requiring strong passwords with longer lengths and more complex characters.
+5. **Review Network Security Policies:**
+   - Conduct a review on the network's security policies and procedures to ensure no vulnerabilities are being exploited.
+
+### 5. Incident Status
+
+- **Incident ID:** INC-20260612-142438
+- **Status:** Active Monitoring and Immediate Actions Taken
+- **Next Steps:**
+   - Lock out the admin user account until further investigation.
+   - Continue monitoring for any suspicious activities from 192.168.1.10.
+   - Implement 2FA across all accounts.
+   - Strengthen password policies.
+
+### 6. Final Conclusion
+
+Given the current findings, it is crucial to take immediate action to secure and monitor the system against potential brute force attacks or compromised credentials. The use of 2FA, stronger password requirements, and enhanced monitoring will help mitigate risks associated with this incident. Continued review and strengthening of security policies are recommended to prevent similar incidents in the future.

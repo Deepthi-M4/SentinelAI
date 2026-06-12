@@ -1,0 +1,55 @@
+### 1. Executive Summary
+
+The current SOC incident involves multiple failed login attempts from a single IP address (192.168.1.10). This indicates potential brute force attacks or phishing activities, which require immediate attention and security enhancements.
+
+### 2. Threat Level
+
+**Threat Level:** MEDIUM
+
+**Reason:** The threat level is currently set at MEDIUM based on the repeated failed login attempts from a single IP address. While no direct evidence of malicious files exists, suspicious user activity warrants enhanced monitoring and security measures to prevent unauthorized access.
+
+### 3. Indicators of Compromise
+
+- **Failed Login Attempts**: Multiple unsuccessful login attempts (3) from a single IP address suggest coordinated or persistent attacks.
+- **No Direct Evidence of Malicious Files**: No signs of malware or advanced attack indicators are present in the logs, but this does not eliminate the possibility of phishing or brute force activities.
+
+### 4. Recommended Actions
+
+1. **Implement Multi-Factor Authentication (MFA)**:
+   - Require MFA for all logins and configure policies to automatically lock out accounts after a certain number of failed attempts.
+   
+2. **Monitor User Activities**:
+   - Enable user activity monitoring and create audit logs to track all access attempts, including failed login attempts.
+
+3. **Change Admin Passwords Regularly**:
+   - Prompt users to change their admin passwords frequently and consider requiring MFA for logins from known trusted IP addresses (e.g., 192.168.1.10).
+
+4. **Limit Failed Login Attempts**:
+   - Implement policies that restrict the number of failed login attempts before locking out an account or temporarily blocking access.
+   
+5. **Educate Users**:
+   - Conduct training sessions focusing on secure password practices, phishing techniques, and awareness of potential insider threats.
+   
+6. **Enhanced Monitoring Framework**:
+   - Develop a comprehensive monitoring framework that integrates user activity logs with security alerts from MFA systems.
+  
+7. **Regular Security Audits**:
+   - Schedule regular security audits to ensure all recommended controls are effectively implemented and functioning as intended.
+
+8. **Incident Response Plan**:
+   - Establish a clear incident response plan for handling future similar incidents promptly and efficiently, ensuring key personnel are trained on the procedures.
+   
+9. **Continuous Security Training**:
+   - Provide ongoing training sessions for all users to keep them updated on emerging threats and best practices.
+  
+10. **Secure Infrastructure Design**:
+    - Continuously review and update your network infrastructure design to include robust security controls like MFA, secure authentication mechanisms, and intrusion detection systems (IDS).
+
+### 5. Incident Status
+
+- The current incident is classified as "Active" with multiple failed login attempts still occurring from the same IP address.
+- Immediate actions have been initiated to implement MFA, monitor user activities, change admin passwords regularly, limit failed login attempts, educate users, and establish an enhanced monitoring framework.
+
+### 6. Final Conclusion
+
+The repeated failed login attempts are a significant security concern that necessitate immediate action. By implementing the recommended actions, we can significantly reduce the risk of unauthorized access and enhance overall cybersecurity posture. Continued monitoring and regular audits will help ensure these measures are effective in preventing future incidents of this nature.

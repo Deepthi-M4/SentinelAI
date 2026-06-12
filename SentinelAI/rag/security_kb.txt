@@ -1,0 +1,44 @@
+CASE 1
+
+Attack Type: Brute Force
+
+Indicators:
+Repeated failed login attempts
+Same source IP
+
+Mitigation:
+Block IP
+Enable MFA
+Enable account lockout
+
+================================
+
+CASE 2
+
+Attack Type: SQL Injection
+
+Indicators:
+UNION SELECT
+DROP TABLE
+OR 1=1
+
+Mitigation:
+Block source IP
+Sanitize inputs
+Use prepared statements
+
+================================
+
+CASE 3
+
+Attack Type: Credential Stuffing
+
+Indicators:
+Multiple usernames
+Same IP
+Authentication failures
+
+Mitigation:
+Password reset
+Enable MFA
+Rate limiting
